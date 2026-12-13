@@ -1,0 +1,67 @@
+model,family,seed,chunk_acc,chunk_macro_f1,rec_acc,rec_macro_f1,train_time_s,trainable_params,inference_params,notes,timestamp
+SVM (RBF) + handcrafted,Classical ML,42,0.7325,0.7224,0.7651,0.7495,4.8,397201,397201,val F1 0.757; size = support vectors / tree nodes,2026-12-09 13:14
+SVM (RBF) + handcrafted,Classical ML,1,0.7273,0.7169,0.7651,0.7493,4.9,397201,397201,val F1 0.757; size = support vectors / tree nodes,2026-12-09 13:14
+SVM (RBF) + handcrafted,Classical ML,123,0.7273,0.7187,0.7718,0.7551,5.7,397201,397201,val F1 0.757; size = support vectors / tree nodes,2026-12-09 13:15
+Random Forest + handcrafted,Classical ML,42,0.6958,0.6849,0.7315,0.7196,15.4,390420,390420,val F1 0.665; size = support vectors / tree nodes,2026-12-09 13:15
+Random Forest + handcrafted,Classical ML,1,0.6853,0.6708,0.7047,0.695,15.5,392188,392188,val F1 0.667; size = support vectors / tree nodes,2026-12-09 13:16
+Random Forest + handcrafted,Classical ML,123,0.6923,0.6823,0.7181,0.7156,15.4,392474,392474,val F1 0.674; size = support vectors / tree nodes,2026-12-09 13:17
+XGBoost + handcrafted,Classical ML,42,0.722,0.7048,0.745,0.7253,41.7,57738,57738,val F1 0.730; size = support vectors / tree nodes,2026-12-09 13:19
+XGBoost + handcrafted,Classical ML,1,0.7203,0.7059,0.7517,0.7319,49.2,67048,67048,val F1 0.734; size = support vectors / tree nodes,2026-12-09 13:21
+XGBoost + handcrafted,Classical ML,123,0.7308,0.7163,0.7517,0.7303,38.2,57840,57840,val F1 0.720; size = support vectors / tree nodes,2026-12-09 13:24
+EfficientNet-B0 (fine-tuned),Deep learning,42,0.8654,0.8563,0.906,0.8968,113.6,4019782,4019782,val F1 0.900,2026-12-09 13:40
+EfficientNet-B0 (fine-tuned),Deep learning,1,0.8549,0.8465,0.906,0.9008,147.7,4019782,4019782,val F1 0.887,2026-12-09 13:43
+EfficientNet-B0 (fine-tuned),Deep learning,123,0.8444,0.8343,0.8859,0.8793,131.7,4019782,4019782,val F1 0.880,2026-12-09 13:45
+PANNs embedding + LogReg,Pretrained embedding,42,0.7045,0.6857,0.7785,0.767,6.4,20490,81857561,val F1 0.722; inference includes frozen CNN14,2026-12-09 13:52
+PANNs embedding + LogReg,Pretrained embedding,1,0.7045,0.6857,0.7785,0.767,4.0,20490,81857561,val F1 0.722; inference includes frozen CNN14,2026-12-09 13:53
+PANNs embedding + LogReg,Pretrained embedding,123,0.7045,0.6857,0.7785,0.767,4.9,20490,81857561,val F1 0.722; inference includes frozen CNN14,2026-12-09 13:53
+PANNs embedding + XGBoost,Pretrained embedding,42,0.6976,0.6805,0.7785,0.7734,8.9,64760,81901831,val F1 0.713; inference includes frozen CNN14,2026-12-09 13:54
+PANNs embedding + XGBoost,Pretrained embedding,1,0.7063,0.694,0.7651,0.7613,9.6,64856,81901927,val F1 0.719; inference includes frozen CNN14,2026-12-09 13:54
+PANNs embedding + XGBoost,Pretrained embedding,123,0.6906,0.6732,0.7584,0.749,9.5,64910,81901981,val F1 0.718; inference includes frozen CNN14,2026-12-09 13:55
+LARK-Net,LARK-Net (ours),42,0.7727,0.7602,0.8523,0.8445,113.6,1203592,83040663,val F1 0.810; epochs run 41,2026-12-09 14:13
+LARK-Net,LARK-Net (ours),1,0.771,0.7581,0.8255,0.8176,149.3,1203592,83040663,val F1 0.829; epochs run 54,2026-12-09 14:15
+LARK-Net,LARK-Net (ours),123,0.7797,0.7709,0.8523,0.844,90.6,1203592,83040663,val F1 0.827; epochs run 33,2026-12-09 14:17
+LARK-Net-Lite,LARK-Net (ours),42,0.715,0.7087,0.7852,0.7705,42.3,562302,562302,val F1 0.808; epochs run 16,2026-12-09 14:17
+LARK-Net-Lite,LARK-Net (ours),1,0.8129,0.8009,0.8591,0.8472,135.1,562302,562302,val F1 0.843; epochs run 51,2026-12-09 14:20
+LARK-Net-Lite,LARK-Net (ours),123,0.792,0.7803,0.8322,0.8226,116.0,562302,562302,val F1 0.850; epochs run 44,2026-12-09 14:22
+Ablation: concat instead of gate,Ablation,42,0.7343,0.7193,0.8054,0.8046,61.5,1105032,82942103,val F1 0.811; epochs run 22,2026-12-09 14:23
+Ablation: concat instead of gate,Ablation,1,0.7343,0.7267,0.7919,0.7806,49.6,1105032,82942103,val F1 0.802; epochs run 18,2026-12-09 14:24
+Ablation: concat instead of gate,Ablation,123,0.7622,0.7487,0.8389,0.8309,85.0,1105032,82942103,val F1 0.816; epochs run 31,2026-12-09 14:25
+Ablation: no auxiliary loss,Ablation,42,0.7308,0.7232,0.8255,0.8206,49.4,1199722,83036793,val F1 0.778; epochs run 18,2026-12-09 14:26
+Ablation: no auxiliary loss,Ablation,1,0.7325,0.7165,0.7987,0.7878,68.0,1199722,83036793,val F1 0.784; epochs run 25,2026-12-09 14:27
+Ablation: no auxiliary loss,Ablation,123,0.7413,0.7283,0.8054,0.7976,85.4,1199722,83036793,val F1 0.800; epochs run 31,2026-12-09 14:28
+Ablation: CNN stream only,Ablation,42,0.8514,0.8455,0.8658,0.8629,151.8,455274,455274,val F1 0.850; epochs run 60,2026-12-09 14:31
+Ablation: CNN stream only,Ablation,1,0.8269,0.8259,0.8725,0.8693,141.0,455274,455274,val F1 0.866; epochs run 55,2026-12-09 14:33
+Ablation: CNN stream only,Ablation,123,0.8374,0.8339,0.8725,0.8687,152.0,455274,455274,val F1 0.859; epochs run 60,2026-12-09 14:36
+Ablation: embedding stream only,Ablation,42,0.6731,0.6578,0.7718,0.7626,9.8,559242,82396313,val F1 0.719; epochs run 18,2026-12-09 14:36
+Ablation: embedding stream only,Ablation,1,0.6661,0.6502,0.7248,0.7167,15.3,559242,82396313,val F1 0.715; epochs run 28,2026-12-09 14:36
+Ablation: embedding stream only,Ablation,123,0.6608,0.6388,0.7651,0.7484,14.0,559242,82396313,val F1 0.716; epochs run 26,2026-12-09 14:36
+Ablation: handcrafted stream only,Ablation,42,0.7115,0.6986,0.7517,0.7283,9.3,39946,39946,val F1 0.795; epochs run 21,2026-12-09 14:37
+Ablation: handcrafted stream only,Ablation,1,0.7378,0.7275,0.7651,0.7454,10.1,39946,39946,val F1 0.799; epochs run 20,2026-12-09 14:37
+Ablation: handcrafted stream only,Ablation,123,0.736,0.7212,0.7718,0.7539,10.4,39946,39946,val F1 0.787; epochs run 21,2026-12-09 14:37
+Ablation: EfficientNet stream only,Ablation,42,0.8584,0.8538,0.8658,0.8638,190.7,4172230,4172230,val F1 0.888; epochs run 30,2026-12-10 14:01
+Ablation: CNN stream only (long schedule),Ablation,42,0.8549,0.85,0.8658,0.8596,328.1,455274,455274,val F1 0.885; epochs run 125,2026-12-10 14:07
+Ablation: EfficientNet stream only,Ablation,1,0.8601,0.8493,0.8859,0.879,161.2,4172230,4172230,val F1 0.895; epochs run 26,2026-12-10 14:09
+Ablation: CNN stream only (long schedule),Ablation,1,0.8497,0.8486,0.8926,0.8882,294.2,455274,455274,val F1 0.894; epochs run 114,2026-12-10 14:19
+Ablation: EfficientNet stream only,Ablation,123,0.8497,0.8407,0.8591,0.8472,124.4,4172230,4172230,val F1 0.894; epochs run 20,2026-12-10 14:21
+Ablation: CNN stream only (long schedule),Ablation,123,0.8514,0.8511,0.8926,0.8884,305.9,455274,455274,val F1 0.881; epochs run 116,2026-12-10 14:27
+LARK-Net-E+,LARK-Net (ours),42,0.8497,0.8422,0.8725,0.8686,333.5,4920548,86757619,val F1 0.890; stage1 val 0.888; final = stage 3,2026-12-10 14:44
+LARK-Net-E+,LARK-Net (ours),1,0.8444,0.8333,0.8859,0.8775,425.1,4920548,86757619,val F1 0.896; stage1 val 0.895; final = stage 3,2026-12-10 14:48
+LARK-Net-E+,LARK-Net (ours),123,0.8444,0.8347,0.8859,0.8832,389.2,4920548,86757619,val F1 0.896; stage1 val 0.894; final = stage 3,2026-12-10 14:53
+LARK-Net v2,LARK-Net (ours),42,0.8357,0.8329,0.8859,0.8806,431.1,1203592,83040663,val F1 0.888; stage1 val 0.885; final = stage 2,2026-12-10 14:55
+LARK-Net v2,LARK-Net (ours),1,0.8584,0.8532,0.8926,0.8871,374.8,1203592,83040663,val F1 0.894; stage1 val 0.894; final = stage 2,2026-12-10 14:56
+LARK-Net v2,LARK-Net (ours),123,0.8304,0.8209,0.8725,0.8589,408.2,1203592,83040663,val F1 0.884; stage1 val 0.881; final = stage 3,2026-12-10 14:58
+LARK-Net-Lite v2,LARK-Net (ours),42,0.8741,0.8693,0.906,0.9001,417.7,562302,562302,val F1 0.908; stage1 val 0.885; final = stage 3,2026-12-10 14:59
+LARK-Net-Lite v2,LARK-Net (ours),1,0.8654,0.8622,0.906,0.904,369.4,562302,562302,val F1 0.911; stage1 val 0.894; final = stage 2,2026-12-10 15:00
+LARK-Net-Lite v2,LARK-Net (ours),123,0.8741,0.8681,0.8926,0.8847,403.0,562302,562302,val F1 0.905; stage1 val 0.881; final = stage 3,2026-12-10 15:02
+LARK-Net-E,LARK-Net (ours),42,0.8689,0.8647,0.8792,0.8738,443.8,4279258,4279258,val F1 0.908; stage1 val 0.888; final = stage 2,2026-12-12 11:29
+LARK-Net-E,LARK-Net (ours),1,0.8951,0.8878,0.9195,0.9095,507.4,4279258,4279258,val F1 0.919; stage1 val 0.895; final = stage 3,2026-12-12 11:35
+LARK-Net-E,LARK-Net (ours),123,0.8759,0.8678,0.8993,0.8908,426.4,4279258,4279258,val F1 0.910; stage1 val 0.894; final = stage 3,2026-12-12 11:46
+Ablation (LARK-Net-E): concat instead of gate,Ablation,42,0.8636,0.857,0.8725,0.8655,411.2,4246362,4246362,val F1 0.912; stage1 val 0.888; final = stage 2,2026-12-13 13:09
+Ablation (LARK-Net-E): concat instead of gate,Ablation,1,0.8689,0.8564,0.906,0.8963,334.5,4246362,4246362,val F1 0.917; stage1 val 0.895; final = stage 2,2026-12-13 13:12
+Ablation (LARK-Net-E): concat instead of gate,Ablation,123,0.8776,0.8696,0.8658,0.8571,293.9,4246362,4246362,val F1 0.908; stage1 val 0.894; final = stage 3,2026-12-13 13:15
+Ablation (LARK-Net-E): no auxiliary loss,Ablation,42,0.8549,0.8502,0.8725,0.8662,421.7,4276678,4276678,val F1 0.905; stage1 val 0.888; final = stage 2,2026-12-13 13:19
+Ablation (LARK-Net-E): no auxiliary loss,Ablation,1,0.8601,0.8484,0.8792,0.8676,315.7,4276678,4276678,val F1 0.911; stage1 val 0.895; final = stage 2,2026-12-13 13:21
+Ablation (LARK-Net-E): no auxiliary loss,Ablation,123,0.8619,0.8527,0.8725,0.8599,259.9,4276678,4276678,val F1 0.886; stage1 val 0.894; final = stage 2,2026-12-13 13:23
+Ablation (LARK-Net-E): single-stage training,Ablation,42,0.8497,0.8417,0.8859,0.8769,103.3,4279258,4279258,"val F1 0.899; single stage, epochs run 16",2026-12-13 13:25
+Ablation (LARK-Net-E): single-stage training,Ablation,1,0.8619,0.8554,0.8859,0.8769,162.3,4279258,4279258,"val F1 0.900; single stage, epochs run 25",2026-12-13 13:28
+Ablation (LARK-Net-E): single-stage training,Ablation,123,0.8601,0.8529,0.8792,0.8695,85.0,4279258,4279258,"val F1 0.887; single stage, epochs run 13",2026-12-13 13:29

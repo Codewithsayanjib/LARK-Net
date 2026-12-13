@@ -1,0 +1,23 @@
+model,Asian Koel / Greater Coucal
+Ablation (LARK-Net-E): concat instead of gate,0.018
+Ablation (LARK-Net-E): no auxiliary loss,0.018
+Ablation (LARK-Net-E): single-stage training,0.018
+Ablation: CNN stream only,0.0
+Ablation: CNN stream only (long schedule),0.006
+Ablation: EfficientNet stream only,0.015
+Ablation: concat instead of gate,0.048
+Ablation: embedding stream only,0.039
+Ablation: handcrafted stream only,0.012
+Ablation: no auxiliary loss,0.042
+Ablation: single-stage LARK-Net,0.039
+Ablation: single-stage LARK-Net-Lite,0.012
+EfficientNet-B0 (fine-tuned),0.021
+LARK-Net v2,0.036
+LARK-Net-E,0.015
+LARK-Net-E+,0.054
+LARK-Net-Lite v2,0.006
+PANNs embedding + LogReg,0.018
+PANNs embedding + XGBoost,0.003
+Random Forest + handcrafted,0.003
+SVM (RBF) + handcrafted,0.018
+XGBoost + handcrafted,0.0

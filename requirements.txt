@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+librosa
+torch
+timm
+xgboost
+panns-inference
+requests
+tqdm
+jupyterlab

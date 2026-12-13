@@ -1,0 +1,17 @@
+model,snr_db,chunk_acc,chunk_macro_f1,rec_acc,rec_macro_f1
+LARK-Net-Lite v2,clean,0.8741,0.8693,0.906,0.9001
+LARK-Net-E,clean,0.8689,0.8647,0.8792,0.8738
+EfficientNet-B0 (fine-tuned),clean,0.8654,0.8563,0.906,0.8968
+SVM (RBF) + handcrafted,clean,0.729,0.7195,0.7584,0.7435
+LARK-Net-Lite v2,20,0.8322,0.8313,0.8523,0.8511
+LARK-Net-E,20,0.8549,0.8535,0.8792,0.8779
+EfficientNet-B0 (fine-tuned),20,0.8339,0.8415,0.8725,0.881
+SVM (RBF) + handcrafted,20,0.6311,0.5983,0.6711,0.6365
+LARK-Net-Lite v2,10,0.7395,0.7291,0.7718,0.7465
+LARK-Net-E,10,0.7517,0.754,0.7517,0.7449
+EfficientNet-B0 (fine-tuned),10,0.8374,0.842,0.8591,0.8542
+SVM (RBF) + handcrafted,10,0.3881,0.3318,0.396,0.3341
+LARK-Net-Lite v2,5,0.6801,0.672,0.6913,0.674
+LARK-Net-E,5,0.7028,0.7127,0.7114,0.7196
+EfficientNet-B0 (fine-tuned),5,0.7972,0.8061,0.8456,0.8488
+SVM (RBF) + handcrafted,5,0.2517,0.1753,0.2483,0.1685

@@ -1,0 +1,14 @@
+,recordings,chunks
+species: Asian Koel,133,
+species: Common Iora,102,
+species: Common Tailorbird,150,
+species: Greater Coucal,55,
+species: Malabar Whistling Thrush,69,
+species: Puff-throated Babbler,104,
+species: Purple-rumped Sunbird,78,
+species: Red-whiskered Bulbul,72,
+species: White-cheeked Barbet,99,
+species: White-throated Kingfisher,119,
+split: test,149,572.0
+split: train,685,2620.0
+split: val,147,546.0

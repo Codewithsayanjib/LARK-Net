@@ -1,0 +1,19 @@
+model,baseline,seed,larknet_right_baseline_wrong,baseline_right_larknet_wrong,p_value
+LARK-Net-E,SVM (RBF) + handcrafted,42,97,19,8.630003120928982e-14
+LARK-Net-E,SVM (RBF) + handcrafted,1,109,13,4.6781986602209963e-20
+LARK-Net-E,SVM (RBF) + handcrafted,123,95,10,1.5854524913510498e-18
+LARK-Net-E,Random Forest + handcrafted,42,110,11,1.0649328302642987e-21
+LARK-Net-E,Random Forest + handcrafted,1,130,10,8.905530390317101e-28
+LARK-Net-E,Random Forest + handcrafted,123,120,15,1.6097763627609886e-21
+LARK-Net-E,XGBoost + handcrafted,42,99,15,2.355799901240388e-16
+LARK-Net-E,XGBoost + handcrafted,1,110,10,1.917329051435738e-22
+LARK-Net-E,XGBoost + handcrafted,123,94,11,1.3869287779064768e-17
+LARK-Net-E,EfficientNet-B0 (fine-tuned),42,22,20,0.8776143287523154
+LARK-Net-E,EfficientNet-B0 (fine-tuned),1,32,9,0.000430857042374555
+LARK-Net-E,EfficientNet-B0 (fine-tuned),123,32,14,0.011351591436778108
+LARK-Net-E,PANNs embedding + LogReg,42,109,15,8.670257546981357e-19
+LARK-Net-E,PANNs embedding + LogReg,1,121,12,7.805904320346072e-24
+LARK-Net-E,PANNs embedding + LogReg,123,111,13,1.4575322761455106e-20
+LARK-Net-E,PANNs embedding + XGBoost,42,117,19,2.0689342554664887e-18
+LARK-Net-E,PANNs embedding + XGBoost,1,125,17,1.6665029711480696e-21
+LARK-Net-E,PANNs embedding + XGBoost,123,124,18,1.1693737942974311e-20
